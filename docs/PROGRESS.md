@@ -11,3 +11,8 @@ Project created from the golden path. Nothing else yet.
 Done: ...
 Next: ...
 Blocked: ... -->
+
+### 2026-12-01: Reject negative days in accrue() (issue #9)
+Done: accrue() raises ValueError for negative days; added unit tests for negative and zero input.
+Next: nothing.
+Blocked: nothing.
